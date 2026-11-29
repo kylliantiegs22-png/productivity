@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Icon set preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: chill, cinematic night HUD
+   IDEA: a sticker sheet of in-game HUD glyphs on a dark sunset ground
+   PICTURE: the icons themselves, large, glowing, then shown in an app row
+   COLOUR and TYPE: project sunset palette only; Bebas Neue + Inter
+   LAYOUT: one column, sections divided by thin lines, no cards */
+:root{color-scheme:dark;--bg:#160B26;--track:#2B1342;--line:#3A1C55;--pink:#FF4F9A;--orange:#FF9A4D;--ink:#FFEBD9;--sub:#C8A6C4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1,h2,.num{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,8vw,64px);background:linear-gradient(90deg,var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:32px;color:var(--ink)}
+p{color:var(--sub);margin:.4em 0 0;max-width:62ch}
+section{border-top:1px solid var(--line);padding:36px 0}
+header{padding-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 20px;margin-top:24px}
+.ic{display:flex;flex-direction:column;gap:12px}
+.ic svg{width:72px;height:72px;filter:drop-shadow(0 0 6px rgba(255,79,154,.45))}
+.ic b{font-weight:600;font-size:15px}
+.ic span{color:var(--sub);font-size:13px}
+.ranks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:24px}
+.rank{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.rank svg{width:100%;max-width:120px;height:auto}
+.rank .num{font-size:22px;color:var(--sub)}
+.sizes{display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px;margin-top:24px}
+.sizes div{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--sub);font-size:13px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:first-child{border-top:1px solid var(--line)}
+.row .t{flex:1}.row .t small{display:block;color:var(--sub);font-size:13px}
+.row .xp{font-family:"Bebas Neue",sans-serif;font-size:24px;color:var(--pink)}
+.box{width:24px;height:24px;border:2px solid var(--line);flex:none}
+.box.on{background:linear-gradient(135deg,var(--pink),var(--orange));border:0;box-shadow:0 0 10px rgba(255,79,154,.55)}
+.hud{display:flex;flex-wrap:wrap;gap:28px;align-items:center;margin:24px 0 18px}
+.hud div{display:flex;align-items:center;gap:8px}
+.hud .num{font-size:34px}
+.mock{max-width:420px}
+.foot{color:var(--sub);font-size:13px}
+@media(max-width:520px){.ranks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.ic svg,.rank svg{animation:in .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4F9A"/><stop offset="1" stop-color="#FF9A4D"/></linearGradient>
+<!-- 24px grid, 2px stroke, square caps, mitred joins: sharp HUD look -->
+<symbol id="i-health" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 13h4l2.5-6 4 11 3-8 1.5 3H22"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></symbol>
+<symbol id="i-money" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 6h20v12H2z"/><path d="M12 8.5 15.5 12 12 15.5 8.5 12z"/><path d="M5 9v0M19 15v0"/></symbol>
+<symbol id="i-relationship" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 21 3 12V7l4-4h3l2 3 2-3h3l4 4v5z"/></symbol>
+<symbol id="i-work" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 7h20v13H2zM8 7V3h8v4M2 12h20M11 12v2h2v-2"/></symbol>
+<symbol id="i-exp" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-streak" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 1.5-4.5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></symbol>
+<symbol id="i-week" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 5h18v16H3zM3 10h18M8 2v4M16 2v4M7 14h2M11 14h2M15 14h2M7 17h2"/></symbol>
+<symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1v4M12 19v4M1 12h4M19 12h4"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.6l-6.4 3.5L7 14l-5.3-5 7.2-.9z"/></symbol>
+</defs></svg>
+
+<div class="wrap">
+<header>
+<h1>Icon set</h1>
+<p>Original line icons for the app, drawn on a 24px grid with sharp corners and a pink-to-orange glow. Uses only the app's sunset colours. Nothing here is copied from any game.</p>
+</header>
+
+<section>
+<h2>Categories</h2>
+<div class="grid" id="cats"></div>
+</section>
+
+<section>
+<h2>EXP, streak and nav</h2>
+<div class="grid" id="hud"></div>
+</section>
+
+<section>
+<h2>Rank badges</h2>
+<p>Placeholder tiers 1 to 5, in a wanted-level style: stars fill as you climb. Rank names are still to be decided.</p>
+<div class="ranks" id="ranks"></div>
+</section>
+
+<section>
+<h2>In the app</h2>
+<p>How they would sit on the Today screen.</p>
+<div class="mock">
+<div class="hud">
+<div><svg width="28" height="28" stroke="url(#g)"><use href="#i-exp"/></svg><span class="num" style="color:var(--pink)">320</span><span style="color:var(--sub)">/ 500</span></div>
+<div><svg width="28" height="28" stroke="url(#g)"><use href="#i-streak"/></svg><span class="num">6</span><span style="color:var(--sub)">days</span></div>
+</div>
+<div id="rows"></div>
+</div>
+</section>
+
+<section>
+<h2>Sizes</h2>
+<p>They stay readable from nav-bar size up to headline size.</p>
+<div class="sizes" id="sizes"></div>
+</section>
+
+<p class="foot">Preview only. Not wired into the app yet.</p>
+</div>
+
+<script>
+{
+const svg=(id,s=72,st='url(#g)')=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" stroke="${st}"><use href="#${id}"/></svg>`;
+const cats=[['i-health','Health','Pulse line'],['i-home','Home','House'],['i-money','Money','Banknote'],['i-work','Work','Briefcase'],['i-relationship','Relationship','Angular heart']];
+const hud=[['i-exp','EXP','Lightning bolt'],['i-streak','Streak','Flame'],['i-plan','Plan','Target sight'],['i-week','Week','Calendar']];
+const card=a=>a.map(([id,n,d],i)=>`<div class="ic">${svg(id).replace('<svg',`<svg style="animation-delay:${i*70}ms"`)}<b>${n}</b><span>${d}</span></div>`).join('');
+document.getElementById('cats').innerHTML=card(cats);
+document.getElementById('hud').innerHTML=card(hud);
+
+// rank badge: sharp frame, tier numeral, 5 stars with n filled; higher tiers get a second frame and more glow
+const badge=n=>{
+  const stars=[0,1,2,3,4].map(i=>{const x=8+i*17,on=i<n;return `<use href="#star" x="${x}" y="70" width="14" height="14" fill="${on?'url(#g)':'none'}" stroke="${on?'none':'#3A1C55'}" stroke-width="1.5"/>`}).join('');
+  const glow=[0,2,4,6,9,12][n];
+  const outer=n>=3?`<rect x="2" y="2" width="96" height="96" fill="none" stroke="url(#g)" stroke-width="1" opacity="${n>=5?1:.5}"/>`:'';
+  const corners=n>=4?`<path d="M6 16V6h10M84 6h10v10M94 84v10H84M16 94H6V84" fill="none" stroke="#FFEBD9" stroke-width="2"/>`:'';
+  return `<svg viewBox="0 0 100 100" style="filter:drop-shadow(0 0 ${glow}px rgba(255,79,154,.55));animation-delay:${n*80}ms">
+  <rect x="8" y="8" width="84" height="84" fill="#2B1342" stroke="url(#g)" stroke-width="2.5"/>${outer}${corners}
+  <text x="50" y="58" text-anchor="middle" font-family="Bebas Neue,Impact,sans-serif" font-size="44" fill="#FFEBD9">${['','I','II','III','IV','V'][n]}</text>${stars}</svg>`;
+};
+document.getElementById('ranks').innerHTML=[1,2,3,4,5].map(n=>`<div class="rank">${badge(n)}<span class="num">Tier ${n}</span></div>`).join('');
+
+const rows=[['i-health','Gym session','Health',80,1],['i-home','Clean kitchen','Home',40,1],['i-money','Review budget','Money',60,0],['i-work','Finish report','Work',120,0],['i-relationship','Call Mum','Relationship',50,0]];
+document.getElementById('rows').innerHTML=rows.map(([id,t,c,x,on])=>`<div class="row"><div class="box${on?' on':''}"></div>${svg(id,24)}<div class="t">${t}<small>${c}</small></div><span class="xp">+${x}</span></div>`).join('');
+
+document.getElementById('sizes').innerHTML=[16,24,32,48].map(s=>`<div>${svg('i-exp',s)}${s}px</div>`).join('')+[16,24,32,48].map(s=>`<div>${svg('i-streak',s,'#FFEBD9')}${s}px</div>`).join('');
+}
+</script>
+</body></html>
