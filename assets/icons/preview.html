@@ -48,23 +48,32 @@ header{padding-bottom:28px}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4F9A"/><stop offset="1" stop-color="#FF9A4D"/></linearGradient>
-<!-- 24px grid, 2px stroke, square caps, mitred joins: sharp HUD look -->
-<symbol id="i-health" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 13h4l2.5-6 4 11 3-8 1.5 3H22"/></symbol>
-<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></symbol>
-<symbol id="i-money" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 6h20v12H2z"/><path d="M12 8.5 15.5 12 12 15.5 8.5 12z"/><path d="M5 9v0M19 15v0"/></symbol>
-<symbol id="i-relationship" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 21 3 12V7l4-4h3l2 3 2-3h3l4 4v5z"/></symbol>
-<symbol id="i-work" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 7h20v13H2zM8 7V3h8v4M2 12h20M11 12v2h2v-2"/></symbol>
-<symbol id="i-exp" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
-<symbol id="i-streak" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 1.5-4.5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></symbol>
-<symbol id="i-week" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 5h18v16H3zM3 10h18M8 2v4M16 2v4M7 14h2M11 14h2M15 14h2M7 17h2"/></symbol>
-<symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1v4M12 19v4M1 12h4M19 12h4"/></symbol>
+<!-- 24px grid, 2px stroke, rounded caps and joins -->
+<symbol id="i-health" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h4l2.5-6 4 11 3-8 1.5 3H22"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></symbol>
+<symbol id="i-money" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20v12H2z"/><path d="M12 8.5 15.5 12 12 15.5 8.5 12z"/><path d="M5 9v0M19 15v0"/></symbol>
+<symbol id="i-relationship" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-8.5-5-8.5-11A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8.5 2.5c0 6-8.5 11-8.5 11z"/></symbol>
+<symbol id="i-work" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20v13H2zM8 7V3h8v4M2 12h20M11 12v2h2v-2"/></symbol>
+<symbol id="i-exp" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-streak" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 1.5-4.5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></symbol>
+<symbol id="i-week" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v16H3zM3 10h18M8 2v4M16 2v4M7 14h2M11 14h2M15 14h2M7 17h2"/></symbol>
+<symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1v4M12 19v4M1 12h4M19 12h4"/></symbol>
+<symbol id="s-health" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 13h4l2.5-6 4 11 3-8 1.5 3H22"/></symbol>
+<symbol id="s-home" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></symbol>
+<symbol id="s-money" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 6h20v12H2z"/><path d="M12 8.5 15.5 12 12 15.5 8.5 12z"/><path d="M5 9v0M19 15v0"/></symbol>
+<symbol id="s-relationship" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 21 3 12V7l4-4h3l2 3 2-3h3l4 4v5z"/></symbol>
+<symbol id="s-work" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 7h20v13H2zM8 7V3h8v4M2 12h20M11 12v2h2v-2"/></symbol>
+<symbol id="s-exp" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="s-streak" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 1.5-4.5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></symbol>
+<symbol id="s-week" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 5h18v16H3zM3 10h18M8 2v4M16 2v4M7 14h2M11 14h2M15 14h2M7 17h2"/></symbol>
+<symbol id="s-plan" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1v4M12 19v4M1 12h4M19 12h4"/></symbol>
 <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.6l-6.4 3.5L7 14l-5.3-5 7.2-.9z"/></symbol>
 </defs></svg>
 
 <div class="wrap">
 <header>
 <h1>Icon set</h1>
-<p>Original line icons for the app, drawn on a 24px grid with sharp corners and a pink-to-orange glow. Uses only the app's sunset colours. Nothing here is copied from any game.</p>
+<p>Original line icons for the app, drawn on a 24px grid with softened line ends and a pink-to-orange glow. Uses only the app's sunset colours. Nothing here is copied from any game.</p>
 </header>
 
 <section>
@@ -96,6 +105,12 @@ header{padding-bottom:28px}
 </section>
 
 <section>
+<h2>Soft vs sharp</h2>
+<p>Top row is the new softer style, bottom row the original sharp one. Badges, buttons and checkboxes stay sharp-cornered.</p>
+<div class="sizes" id="cmp"></div>
+</section>
+
+<section>
 <h2>Sizes</h2>
 <p>They stay readable from nav-bar size up to headline size.</p>
 <div class="sizes" id="sizes"></div>
@@ -107,7 +122,7 @@ header{padding-bottom:28px}
 <script>
 {
 const svg=(id,s=72,st='url(#g)')=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" stroke="${st}"><use href="#${id}"/></svg>`;
-const cats=[['i-health','Health','Pulse line'],['i-home','Home','House'],['i-money','Money','Banknote'],['i-work','Work','Briefcase'],['i-relationship','Relationship','Angular heart']];
+const cats=[['i-health','Health','Pulse line'],['i-home','Home','House'],['i-money','Money','Banknote'],['i-work','Work','Briefcase'],['i-relationship','Relationship','Heart']];
 const hud=[['i-exp','EXP','Lightning bolt'],['i-streak','Streak','Flame'],['i-plan','Plan','Target sight'],['i-week','Week','Calendar']];
 const card=a=>a.map(([id,n,d],i)=>`<div class="ic">${svg(id).replace('<svg',`<svg style="animation-delay:${i*70}ms"`)}<b>${n}</b><span>${d}</span></div>`).join('');
 document.getElementById('cats').innerHTML=card(cats);
@@ -128,6 +143,8 @@ document.getElementById('ranks').innerHTML=[1,2,3,4,5].map(n=>`<div class="rank"
 const rows=[['i-health','Gym session','Health',80,1],['i-home','Clean kitchen','Home',40,1],['i-money','Review budget','Money',60,0],['i-work','Finish report','Work',120,0],['i-relationship','Call Mum','Relationship',50,0]];
 document.getElementById('rows').innerHTML=rows.map(([id,t,c,x,on])=>`<div class="row"><div class="box${on?' on':''}"></div>${svg(id,24)}<div class="t">${t}<small>${c}</small></div><span class="xp">+${x}</span></div>`).join('');
 
+const ids=['health','home','money','work','relationship','exp','streak'];
+document.getElementById('cmp').innerHTML='<div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:18px;width:100%">'+ids.map(n=>svg('i-'+n,40)).join('')+ids.map(n=>svg('s-'+n,40)).join('')+'</div>';
 document.getElementById('sizes').innerHTML=[16,24,32,48].map(s=>`<div>${svg('i-exp',s)}${s}px</div>`).join('')+[16,24,32,48].map(s=>`<div>${svg('i-streak',s,'#FFEBD9')}${s}px</div>`).join('');
 }
 </script>
