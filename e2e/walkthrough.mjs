@@ -13,13 +13,13 @@ const SHOTS = ROOT + 'e2e/shots/';
 const OUT = ROOT + 'e2e/out/';
 mkdirSync(SHOTS, { recursive: true });
 mkdirSync(OUT, { recursive: true });
-const URL_ = 'http://localhost:4173/';
+const URL_ = 'http://localhost:4173/productivity/'; // same sub-path as GitHub Pages
 const VIEW = { width: 390, height: 844 };
 const failures = [];
 const log = (...a) => console.log('  ', ...a);
 
 // ---------- server ----------
-const server = spawn('npx', ['vite', 'preview', '--port', '4173', '--strictPort'], { cwd: ROOT, stdio: 'pipe', detached: true });
+const server = spawn('npx', ['vite', 'preview', '--port', '4173', '--strictPort', '--base', '/productivity/'], { cwd: ROOT, stdio: 'pipe', detached: true });
 const stopServer = () => { try { process.kill(-server.pid); } catch {} };
 process.on('exit', stopServer);
 await new Promise((res, rej) => {
@@ -349,7 +349,7 @@ try {
   const manifest = await (await page.request.get(URL_ + 'manifest.webmanifest')).json();
   assert.equal(manifest.display, 'standalone');
   assert.equal(manifest.theme_color, '#160B26');
-  for (const i of manifest.icons) assert.equal((await page.request.get(URL_ + i.src.slice(1))).status(), 200, i.src);
+  for (const i of manifest.icons) assert.equal((await page.request.get(URL_ + i.src)).status(), 200, i.src);
   assert.equal((await page.request.get(URL_ + 'icons/apple-touch-icon.png')).status(), 200);
   assert.ok(await page.locator('link[rel=apple-touch-icon]').count());
   await page.evaluate(() => navigator.serviceWorker.ready);
