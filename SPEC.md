@@ -12,6 +12,15 @@ A personal phone app that "game-ifies" my day-to-day productivity. I earn EXP fo
 - EXP above the daily target counts toward the weekly target.
 - Missed days: no penalty or carry-over. A streak counter tracks completed days in a row and resets on a miss.
 
+### Decisions (confirmed)
+- The weekly total counts all EXP earned that week (EXP above the daily target is included, not counted separately).
+- Default targets: 500 EXP daily, 3000 EXP weekly. Week starts Monday by default.
+- Each task can be ticked once per day.
+- Changing the daily target applies from today; past days keep the target they had.
+- Deleting or editing a task does not change EXP already earned on past days.
+- An unfinished today does not break the streak; it resets once a full day is missed.
+- Day Complete shows once per day.
+
 ## Platform
 A web app (PWA) I install on my phone's home screen. Mobile-first design. Data stored on the device, with an export/backup option. I don't have a Microsoft subscription, so nothing that needs Excel or Word.
 
